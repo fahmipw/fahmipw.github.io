@@ -784,11 +784,12 @@
 
     /* ===== Combined monitor + phone slide (Project 6 showcase) ===== */
     .device-duo { display: flex; align-items: flex-end; justify-content: center; gap: 28px; width: 100%; }
-    .device-duo .device-monitor { width: min(100%, 500px); flex: 1 1 auto; min-width: 0; }
+    .device-duo .device-monitor { width: min(100%, 500px); flex: 0 1 auto; max-width: 500px; min-width: 0; }
     .device-duo .device-phone { flex: 0 0 auto; }
     @media (min-width: 769px) {
       .quest-card--showcase { grid-template-columns: 1fr; }
       .quest-card--showcase .quest-gallery { max-width: 880px; margin: 0 auto; }
+      .quest-card--showcase .swiper { height: 440px; }
     }
     @media (max-width: 768px) {
       .device-duo { gap: 14px; }
